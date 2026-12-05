@@ -1,6 +1,6 @@
 {
-  "version": "v8.3.0.1032258758 (patches 1.20.0-dev.2-gnc.mpp)",
-  "versionCode": 20260812,
-  "zipUrl": "https://github.com/mandyoquinha-hash/Morphe-Photos-Beta/releases/download/20260812/Photos_Arm64.zip",
+  "version": "v8.3.0.1035852144 (patches 1.20.0-dev.3-gnc.mpp)",
+  "versionCode": 20260816,
+  "zipUrl": "https://github.com/mandyoquinha-hash/Morphe-Photos-Beta/releases/download/20260816/Photos_Arm64.zip",
   "changelog": "https://raw.githubusercontent.com/mandyoquinha-hash/Morphe-Photos-Beta/refs/heads/main/build2.md"
 }
