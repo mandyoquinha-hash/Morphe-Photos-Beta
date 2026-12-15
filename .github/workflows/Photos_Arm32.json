@@ -1,6 +1,6 @@
 {
-  "version": "v8.4.0.1038368332 (patches 1.148.0.mpp)",
-  "versionCode": 20260846,
-  "zipUrl": "https://github.com/mandyoquinha-hash/Morphe-Photos-Beta/releases/download/20260846/Photos_Arm32.zip",
+  "version": "v8.4.0.1038368332 (patches 1.153.0-dev.9.mpp)",
+  "versionCode": 20260850,
+  "zipUrl": "https://github.com/mandyoquinha-hash/Morphe-Photos-Beta/releases/download/20260850/Photos_Arm32.zip",
   "changelog": "https://raw.githubusercontent.com/mandyoquinha-hash/Morphe-Photos-Beta/refs/heads/main/build2.md"
 }
